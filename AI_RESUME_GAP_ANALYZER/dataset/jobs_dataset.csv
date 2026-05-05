@@ -1,0 +1,45 @@
+job_role,skills
+Data Scientist,python machine learning data analysis statistics pandas numpy sql deep learning
+Data Analyst,python sql excel data visualization powerbi tableau statistics pandas
+Machine Learning Engineer,python machine learning deep learning tensorflow pytorch sklearn data pipelines
+AI Engineer,python deep learning nlp computer vision tensorflow pytorch neural networks
+Web Developer,html css javascript react nodejs bootstrap frontend backend
+Frontend Developer,html css javascript react angular vue ui ux responsive design
+Backend Developer,python django flask api sql database authentication microservices
+Full Stack Developer,html css javascript react nodejs python django mongodb sql
+Software Engineer,python java c++ data structures algorithms oops problem solving
+Cyber Security Analyst,network security ethical hacking penetration testing kali linux cryptography
+Ethical Hacker,penetration testing network security web security kali linux burp suite nmap
+Cloud Engineer,aws azure gcp cloud computing docker kubernetes devops
+DevOps Engineer,ci cd docker kubernetes aws linux scripting automation monitoring
+Database Administrator,sql mysql postgresql database tuning backup recovery indexing
+Mobile App Developer,java kotlin android flutter react native mobile development ui ux
+Android Developer,java kotlin android sdk xml firebase rest api
+iOS Developer,swift ios xcode ui ux mobile development
+Game Developer,c++ unity unreal engine game design 3d graphics physics
+UI UX Designer,figma adobe xd wireframing prototyping user research interaction design
+Business Analyst,excel sql data analysis communication stakeholder management reporting
+Product Manager,product strategy roadmap agile scrum leadership communication market research
+System Administrator,linux windows server networking troubleshooting security scripting
+Network Engineer,networking routing switching cisco firewall tcp ip security
+Blockchain Developer,solidity ethereum smart contracts web3 cryptography blockchain
+Data Engineer,python sql etl data pipelines big data hadoop spark kafka
+Big Data Engineer,hadoop spark kafka hive scala big data distributed systems
+AI Researcher,python deep learning research papers nlp computer vision tensorflow pytorch
+QA Engineer,testing automation selenium junit test cases debugging quality assurance
+Automation Tester,selenium python java test automation frameworks ci cd
+Embedded Systems Engineer,c microcontrollers iot embedded systems hardware programming
+IoT Developer,python c iot sensors raspberry pi arduino embedded systems
+AR VR Developer,unity unreal engine c# 3d graphics augmented reality virtual reality
+Digital Marketing Specialist,seo sem google analytics social media marketing content marketing
+SEO Specialist,seo keyword research on page off page analytics search engine optimization
+Content Writer,content writing blogging seo copywriting editing storytelling
+HR Executive,recruitment communication onboarding employee relations hr policies
+Finance Analyst,excel financial modeling accounting budgeting forecasting analysis
+Sales Executive,communication negotiation crm lead generation sales strategy
+Support Engineer,troubleshooting technical support networking customer support issue resolution
+Python Developer,python django flask api sql scripting automation
+Java Developer,java spring boot hibernate oops microservices api development
+C++ Developer,c++ data structures algorithms system programming problem solving
+React Developer,javascript react redux frontend api integration ui ux
+Node.js Developer,nodejs express api backend javascript mongodb authentication
